@@ -1,10 +1,10 @@
 # Day 1: Set up Python, Colab and GitHub
 
-What I built: ...
+What I built: A Python script (day-01/hello.py) that prints my name, today's date, my internship goal, and my Python Version.
 
-What it printed: ...
+What it printed: Hi, I am Priyadharshini. Today is 19 Dec 2026. My goal for this internship: Build an AI chatbot for my daily work. Python version: 3.12.12.
 
-What I learned: ...
+What I learned: How to clone a GitHub repo in Google Colab, run Python scripts line by line, and commit changes to GitHub also the core difference between AI, ML, and GenAI.
 
 ![output](output_day1.png)
 
