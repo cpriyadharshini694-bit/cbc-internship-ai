@@ -1,10 +1,10 @@
 # Day 2: Data with pandas
 
-What I built: ...
+What I built: A script that reads students.csv using pandas.
 
-What it printed: ...
+What it printed: Rows, missing values, average score, students per branch.
 
-What I learned: ...
+What I learned: EEE has the highest average score (64.0) and ECE the lowest (57.6). Only 144 of 200 students passed. CSE has the only 23 students, the fewest.
 
 ![output](output_day2.png)
 
