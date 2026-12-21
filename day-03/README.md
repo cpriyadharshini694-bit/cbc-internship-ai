@@ -1,10 +1,10 @@
 # Day 3: Your first ML model
 
-What I built: ...
+What I built: I trained a basic Decision Tree model to classify Iris flowers by splitting the dataset into 120 training rows and 30 testing rows.
 
-What it printed: ...
+What it printed: with the default random_state = 42, it gave 100% accuracy and predicted the flower as setosa. When I changed the random_state = 7 the accuracy droped to 90%, though it still predicted setosa.
 
-What I learned: ...
+What I learned: Changing random_state changes how the dataset is shuffled before splitting. Since a different set of 30 flowers went into the test group with random_state=7, the accuracy changed to 90%—which showed me how test data selection affects model evaluation.
 
 ![output](output_day3.png)
 
