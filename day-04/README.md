@@ -1,10 +1,10 @@
 # Day 4: Is my model good? Evaluate it
 
-What I built: ...
+What I built: Evaluated a Decision Tree classifier on the Iris dataset with a confusion matrix, classification report, and a 15-row overfitting check.
 
-What it printed: ...
+What it printed: A purely diagonal confusion matrix ([[10, 0, 0], [0, 9, 0], [0, 0, 11]]) with 1.00 accuracy on the full test split, and 100.0% train vs 56.7% test accuracy on the 15-row split.
 
-What I learned: ...
+What I learned: Yes, all non-zero values are on the diagonal (zero misclassifications). A tree trained on only 15 rows overfits by memorizing those samples (100.0% train accuracy) instead of generalizing, dropping test accuracy to 56.7%.
 
 ![output](output_day4.png)
 
